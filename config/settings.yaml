@@ -1,0 +1,23 @@
+skip_datasets:
+  - Active NZ Survey
+  - catalogue.data.govt.nz
+  - Ministry of Health
+  - Random downloaded
+  - rugby
+  - School data
+  - Sport NZ Api's
+
+supported_extensions:
+  - csv
+  - xlsx
+  - xls
+  - json
+  - zip
+
+metadata_only:
+  - pdf
+  - doc
+  - docx
+  - ppt
+  - pptx
+  - txt
